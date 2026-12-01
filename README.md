@@ -14,7 +14,7 @@ boilerplate.
   comes from **AGP 9's built-in Kotlin support**, so modules apply only the Android plugin and no
   `org.jetbrains.kotlin.android` plugin; `jvmTarget` follows `compileOptions` (Java 21). Pure JVM
   modules (`:domain:*`) use the standalone `org.jetbrains.kotlin.jvm` plugin instead.
-* **Build System**: Gradle 9.9.0 + AGP 9.5.1, using Version Catalogs (`gradle/libs.versions.toml`)
+* **Build System**: Gradle 9.9.3+ AGP 9.5.3, using Version Catalogs (`gradle/libs.versions.toml`)
   for dependency versions and `build-logic` convention plugins for shared configuration.
 * **Toolchain**: JDK 21, `compileSdk` / `targetSdk` 37, `minSdk` 28 — all declared once in
   `AppConfig`.

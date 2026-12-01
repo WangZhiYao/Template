@@ -12,7 +12,7 @@
   **AGP 9 内置的 Kotlin 支持**提供，因此模块只应用 Android 插件，不应用
   `org.jetbrains.kotlin.android` 插件；`jvmTarget` 跟随 `compileOptions`（Java 21）。纯 JVM
   模块（`:domain:*`）改用独立的 `org.jetbrains.kotlin.jvm` 插件。
-* **构建系统**：Gradle 9.9.0 + AGP 9.5.1，使用 Version Catalog（`gradle/libs.versions.toml`）
+* **构建系统**：Gradle 9.9.3 + AGP 9.5.3，使用 Version Catalog（`gradle/libs.versions.toml`）
   管理依赖版本，使用 `build-logic` 约定插件统一配置。
 * **工具链**：JDK 21，`compileSdk` / `targetSdk` 37，`minSdk` 28 —— 全部在 `AppConfig` 中
   声明一次。
