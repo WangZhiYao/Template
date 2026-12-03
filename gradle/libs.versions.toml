@@ -11,7 +11,7 @@ espresso = "3.7.0"
 leakcanary = "2.14"
 
 # DI
-hilt = "2.60.1"
+hilt = "2.61"
 
 # Misc
 javax-inject = "1"
