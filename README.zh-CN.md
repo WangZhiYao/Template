@@ -14,7 +14,7 @@
   模块（`:domain:*`）改用独立的 `org.jetbrains.kotlin.jvm` 插件。
 * **构建系统**：Gradle 9.9.3 + AGP 9.5.3，使用 Version Catalog（`gradle/libs.versions.toml`）
   管理依赖版本，使用 `build-logic` 约定插件统一配置。
-* **工具链**：JDK 21，`compileSdk` / `targetSdk` 37，`minSdk` 28 —— 全部在 `AppConfig` 中
+* **工具链**：JDK 21，`compileSdk` 37.2 / `targetSdk` 37，`minSdk` 28 —— 全部在 `AppConfig` 中
   声明一次。
 * **UI**：完全使用 [Jetpack Compose](https://developer.android.com/jetpack/compose)
   （Material 3，版本由 Compose BOM 锁定）。只有一个 `MainActivity`，没有 XML 布局，也没有
@@ -274,6 +274,7 @@ object AppConfig {
     // --- SDK 版本 ---
 
     const val COMPILE_SDK = 37
+    const val COMPILE_SDK_MINOR = 2
     const val MIN_SDK = 28
     const val TARGET_SDK = 37
 

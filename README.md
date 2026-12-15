@@ -16,7 +16,7 @@ boilerplate.
   modules (`:domain:*`) use the standalone `org.jetbrains.kotlin.jvm` plugin instead.
 * **Build System**: Gradle 9.9.3+ AGP 9.5.3, using Version Catalogs (`gradle/libs.versions.toml`)
   for dependency versions and `build-logic` convention plugins for shared configuration.
-* **Toolchain**: JDK 21, `compileSdk` / `targetSdk` 37, `minSdk` 28 — all declared once in
+* **Toolchain**: JDK 21, `compileSdk` 37.2 / `targetSdk` 37, `minSdk` 28 — all declared once in
   `AppConfig`.
 * **UI**: Built entirely with [Jetpack Compose](https://developer.android.com/jetpack/compose)
   (Material 3, versions pinned by the Compose BOM). A single `MainActivity`, no XML layouts and no
@@ -300,6 +300,7 @@ object AppConfig {
     // --- SDK levels ---
 
     const val COMPILE_SDK = 37
+    const val COMPILE_SDK_MINOR = 2
     const val MIN_SDK = 28
     const val TARGET_SDK = 37
 
