@@ -22,7 +22,15 @@ object AppConfig {
 
     // --- SDK levels ---
 
+    /** Major API level of the compile SDK: combined with [COMPILE_SDK_MINOR] this is android-37.2. */
     const val COMPILE_SDK = 37
+
+    /**
+     * Minor API level of the compile SDK. Kept in sync with the compose branch; newer androidx
+     * releases increasingly require compiling against android-37.1 or later.
+     */
+    const val COMPILE_SDK_MINOR = 2
+
     const val MIN_SDK = 28
     const val TARGET_SDK = 37
 

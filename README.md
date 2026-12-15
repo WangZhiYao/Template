@@ -16,7 +16,7 @@ copy-pasted block of boilerplate.
   modules (`:domain:*`) use the separate `org.jetbrains.kotlin.jvm` plugin instead.
 * **Build System**: Gradle 9.9.3 + AGP 9.5.3, using Version Catalogs (`gradle/libs.versions.toml`)
   for dependency versions and `build-logic` convention plugins for shared configuration.
-* **Toolchain**: JDK 21, `compileSdk` / `targetSdk` 37, `minSdk` 28 — all declared once in
+* **Toolchain**: JDK 21, `compileSdk` 37.2 / `targetSdk` 37, `minSdk` 28 — all declared once in
   `AppConfig`.
 * **UI**: Classic Android Views with **ViewBinding** (no `findViewById`, no Kotlin synthetics,
   no Compose). A single `MainActivity` hosting a `NavHostFragment`, Material themes via XML.
@@ -300,6 +300,7 @@ object AppConfig {
     // --- SDK levels ---
 
     const val COMPILE_SDK = 37
+    const val COMPILE_SDK_MINOR = 2
     const val MIN_SDK = 28
     const val TARGET_SDK = 37
 
