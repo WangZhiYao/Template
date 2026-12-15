@@ -46,7 +46,7 @@ jobs:
       # Validates the Gradle wrapper checksum and restores/saves the Gradle
       # user home, dependency and configuration caches between runs.
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v5
+        uses: gradle/actions/setup-gradle@v6
 
       - name: Assemble debug APK
         run: ./gradlew assembleDebug --stacktrace
